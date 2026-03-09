@@ -1,0 +1,62 @@
+### USER REGISTER
+
+POST http://192.168.1.69:3001/api/auth/register
+Content-Type: application/json
+
+{
+  "username": "francotest3",
+  "email": "test32@correo.com",
+  "password": "password123"
+}
+
+### LOGIN USER
+
+POST http://192.168.1.69:3001/api/auth/login
+Content-Type: application/json
+
+{
+    "email": "test32@correo.com",
+    "password": "password123"
+}
+
+
+### LOGIN USER
+
+POST http://192.168.1.69:3001/api/auth/logout
+
+
+### PETICION PRODUCTOs
+
+GET  http://192.168.1.69:3001/api/products
+
+### cracion producto
+
+POST http://192.168.1.69:3001/api/products
+Content-Type: application/json
+
+{
+    "name": "Remera mujer basica",
+    "description": "remera lisa basica de mujer sin estampado con cuello en v lista para vestir de algodon no licra ni plastico",
+    "price": 2000,
+    "stock": 20,
+    "imageUrl": "https://res.cloudinary.com/..."
+}
+
+### PETICION PRODUCTO
+
+PUT  http://192.168.1.69:3001/api/products/69aed76d62829bd4c4de6c4c
+Content-Type: application/json
+
+{
+ "price": 20000
+}
+
+
+### GET obtener producto x id
+
+GET   http://192.168.1.69:3001/api/products/69aed76d62829bd4c4de6c4c
+
+
+### eliminar product x id
+
+DELETE    http://192.168.1.69:3001/api/products/69aed76d62829bd4c4de6c4c
